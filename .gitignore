@@ -1,0 +1,15 @@
+# 原始数据（不随仓库分发）
+data/*.csv
+data/raw/
+*.csv.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 本地产物
+*.log
+.ipynb_checkpoints/
+.DS_Store

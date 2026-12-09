@@ -1,0 +1,8 @@
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+scipy>=1.13
+scikit-learn>=1.4,<2.0
+lightgbm>=4.5
+matplotlib>=3.8
+# 验证组合：Python 3.12 / pandas 2.2.3 / numpy 1.26 / scikit-learn 1.4.0 / lightgbm 4.7.0
+# 换用 scikit-learn 1.9 亦可运行，B05 得 0.310（逐条分数略有重排）
